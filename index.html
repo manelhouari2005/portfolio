@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Maya Singh | Data Scientist Portfolio</title>
+    <meta
+      name="description"
+      content="Data scientist portfolio featuring projects, skills, and experience in machine learning, analytics, and business intelligence."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-blobs" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+    </div>
+
+    <header class="site-header glass">
+      <div class="container nav-wrap">
+        <a href="#top" class="logo">Maya<span>DS</span></a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Data Scientist · ML Engineer · Storyteller</p>
+            <h1>Turning data into decisions, products, and growth.</h1>
+            <p class="lead">
+              I build end-to-end machine learning solutions and analytics
+              dashboards that transform complex data into measurable business
+              outcomes.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-ghost">Hire Me</a>
+            </div>
+            <div class="hero-metrics">
+              <article class="metric glass">
+                <h3>8+ years</h3>
+                <p>Data science experience</p>
+              </article>
+              <article class="metric glass">
+                <h3>42%</h3>
+                <p>Average model lift</p>
+              </article>
+              <article class="metric glass">
+                <h3>25+</h3>
+                <p>Products shipped</p>
+              </article>
+            </div>
+          </div>
+          <div class="hero-card reveal">
+            <div class="profile-card glass">
+              <div class="profile-top">
+                <div class="avatar">MS</div>
+                <div>
+                  <h2>Dr. Maya Singh</h2>
+                  <p>Senior Data Scientist, FinTech & HealthTech</p>
+                </div>
+              </div>
+              <ul class="profile-tags">
+                <li>Python</li>
+                <li>Deep Learning</li>
+                <li>NLP</li>
+                <li>MLOps</li>
+                <li>Tableau</li>
+                <li>SQL</li>
+              </ul>
+              <div class="sparkline" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span
+                ><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container split">
+          <div class="panel glass reveal">
+            <h2>About Me</h2>
+            <p>
+              I am a data scientist focused on predictive modeling, experimentation,
+              and user behavior analytics. My work bridges business strategy and
+              robust machine learning systems.
+            </p>
+            <p>
+              From designing recommendation engines to forecasting demand and
+              preventing fraud, I convert noisy data into clear actions.
+            </p>
+          </div>
+          <div class="panel glass reveal">
+            <h2>Highlights</h2>
+            <ul class="timeline mini">
+              <li><strong>PhD in Applied AI</strong> - University of Michigan</li>
+              <li><strong>Led ML squad</strong> - Improved retention by 18%</li>
+              <li><strong>Speaker</strong> - PyData, Women in AI, DS Summit</li>
+              <li><strong>Mentor</strong> - 50+ aspiring data professionals</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Skills & Toolkit</h2>
+            <p>Technical breadth with strong product and communication depth.</p>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card glass reveal">
+              <h3>Machine Learning</h3>
+              <p>Scikit-learn, XGBoost, LightGBM, TensorFlow, PyTorch</p>
+            </article>
+            <article class="skill-card glass reveal">
+              <h3>Data Engineering</h3>
+              <p>SQL, dbt, Airflow, Spark, BigQuery, Snowflake</p>
+            </article>
+            <article class="skill-card glass reveal">
+              <h3>Visualization</h3>
+              <p>Tableau, Power BI, Plotly, Matplotlib, Seaborn</p>
+            </article>
+            <article class="skill-card glass reveal">
+              <h3>MLOps</h3>
+              <p>Docker, MLflow, CI/CD, model monitoring, A/B testing</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Featured Projects</h2>
+            <p>Real-world outcomes powered by data and experimentation.</p>
+          </div>
+
+          <div class="project-filters reveal" role="group" aria-label="Project filters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="ml">Machine Learning</button>
+            <button class="chip" data-filter="analytics">Analytics</button>
+            <button class="chip" data-filter="nlp">NLP</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card glass reveal" data-type="ml">
+              <h3>Churn Prediction Engine</h3>
+              <p>
+                Built a production-ready ensemble model to predict user churn,
+                increasing retention campaign efficiency by 31%.
+              </p>
+              <div class="pill-row">
+                <span>Python</span><span>XGBoost</span><span>MLflow</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal" data-type="analytics">
+              <h3>Executive KPI Dashboard</h3>
+              <p>
+                Designed a live BI dashboard combining product, revenue, and
+                marketing metrics used by C-level stakeholders weekly.
+              </p>
+              <div class="pill-row">
+                <span>SQL</span><span>Tableau</span><span>dbt</span>
+              </div>
+            </article>
+            <article class="project-card glass reveal" data-type="nlp">
+              <h3>Support Ticket Classifier</h3>
+              <p>
+                Deployed NLP categorization pipeline that reduced ticket triage
+                time by 46% and improved SLA adherence.
+              </p>
+              <div class="pill-row">
+                <span>BERT</span><span>FastAPI</span><span>Docker</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Experience</h2>
+            <p>A journey across strategy, experimentation, and AI execution.</p>
+          </div>
+          <ul class="timeline reveal">
+            <li>
+              <h3>Senior Data Scientist · NovaPay</h3>
+              <p>2022 - Present</p>
+            </li>
+            <li>
+              <h3>Data Scientist · HealthGrid</h3>
+              <p>2019 - 2022</p>
+            </li>
+            <li>
+              <h3>Analytics Consultant · InsightWorks</h3>
+              <p>2016 - 2019</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h2>Let's build with data.</h2>
+          <p>Available for freelance, consulting, and full-time opportunities.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:maya@example.com">maya@example.com</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">Kaggle</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
